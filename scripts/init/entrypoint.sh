@@ -153,7 +153,7 @@ import_module_params() {
         "bank_denoms_metadata")
             module="bank"
             query="denoms-metadata"
-            jq_script='.app_state[$module]["denom_metadata"] = [$params["metadatas"][] | select(.name == env.DENOM_METADATA_NAME)]'
+            jq_script='.app_state[$module]["denom_metadata"] = [$params["metadatas"][] | select(.base == env.DEFAULT_DENOM)]'
             ;;
         "consensus")
             jq_script='.consensus["params"]["block"] = $params["params"]["block"]' 
