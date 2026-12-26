@@ -2,8 +2,8 @@
   "files": {
     "memory/INDEX.md": "b611c572cd483918f1160324d5537e9aa74e9fdba5cbedf31f21f3f98dde4bb2",
     "memory/notes/native-denom-metadata-identity.md": "0fd5f7b797b3bc2b54f6c1b6201d12a30faf02b1bf37a80dfa2a9a61bae177ed",
-    "stats.json": "438b18b7766f67d26c7849785945d9c50e8f5c5c1554faadebd681a736a4048e"
+    "stats.json": "1705658be73ee15a31274075429b7667233b259b8f267d4da8cfe2cc40d5117e"
   },
-  "sealed": "e85a47fd02b853e5f31fe4fd24546daf607f7b49",
+  "sealed": "271af3482efe9c50e01e4c1964750a0cc22dda8c",
   "version": 1
 }
